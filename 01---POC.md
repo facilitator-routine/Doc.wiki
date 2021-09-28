@@ -24,6 +24,6 @@ MongoBd.js -> Conector a la base de datos Mongo<br />
 ** ListRoutines <br />
 Los componentes principales del frontend son:
 
-Caso de uso Prueba de concepto
-El usuario entra a la aplicación y ve un listado de rutinas
-El usuario presiona Agregar y crear una nueva rutina que se agrega al listado
+## Caso de uso Prueba de concepto
+El usuario entra a la aplicación y ve un listado de rutinas<br />
+El usuario presiona Agregar y crear una nueva rutina que se agrega al listado<br />
