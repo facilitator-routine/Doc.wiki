@@ -1,6 +1,9 @@
 ## Objetivo acordado con el docente:
 Script pre-cargado de rutinas + Crear rutina
 
+## Casos de uso
+![cue0](https://github.com/facilitator-routine/Doc/blob/main/Images/casos-uso-E0.png)
+
 ## Diagrama de arquitectura
 --todo link a diagrama
 ## Backend
