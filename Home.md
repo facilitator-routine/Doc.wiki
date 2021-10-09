@@ -6,6 +6,6 @@ Mejorar el proceso de facilitacion de espacios para Oradores, Agilistas, Docente
 Organizar rutinas de facilitacion con la posibilidad de configurar la multimedia
 
 ### ¿Cómo instalo el entorno?
-TODO
+ir a seccion instalacion de entorno
 ### Dashboard de user stories
 https://trello.com/invite/b/onAhY9OV/2b7ab5a982e9d6317646ccb04a553b12/facilitatorroutine
