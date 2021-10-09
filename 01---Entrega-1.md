@@ -3,7 +3,8 @@
 Editar y eliminar rutina. Naegacion entre paginas. Tener estructura de la home (prox paso login). Cuenta regresiva. Cronometro. Refactor en modal. Refactor en estructura de componentes frontend
 
 ## Casos de uso
-![cue1](/Images/casos-uso-e1.png)
+![cue1](https://github.com/facilitator-routine/Doc/blob/main/Images/casos-uso-e1.png)
+
 
 
 ## Backend
