@@ -1,5 +1,22 @@
 # Backend
-TODO
+## Prerequisitos
+Mongo server y client, node
+## Instalación
+Clonar el repositorio backend<br /> 
+$ git clone https://github.com/facilitator-routine/backend.git
+
+Entrar a la carpeta clonada e instalar las dependencias con npm<br /> 
+`$ cd backend`
+
+
+Levantar mongo server en una terminal
+`$ sudo mongod`
+
+Levantar mongo client en una terminal
+`$ mongo`
+
+En otra terminal levantar el backend 
+`$ npm run start-dev`
 # Frontend
 ## Prerequisitos
 NodeJS
@@ -8,7 +25,7 @@ Clonar el repositorio frontend<br />
 $ git clone https://github.com/facilitator-routine/Frontend.git
 
 Entrar a la carpeta clonada e instalar las dependencias con npm<br /> 
-`$ cd tip-2020-c1-grupo1`
+`$ cd frontend`
 
 `$ npm install`
 
