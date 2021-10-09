@@ -5,7 +5,7 @@ Script pre-cargado de rutinas + Crear rutina
 ![cue0](https://github.com/facilitator-routine/Doc/blob/main/Images/casos-uso-E0.png)
 
 ## Diagrama de arquitectura
---todo link a diagrama
+![arq](https://github.com/facilitator-routine/Doc/blob/main/Images/arquitectura.png)
 ## Backend
 Los componentes principales del backend son los modelos:<br /> 
 <br />
