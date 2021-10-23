@@ -3,7 +3,8 @@
 Refactor de entidad Routine, se suman entidades user e item. Se agrega integracion continua y test en el backend
 
 ## Casos de uso
-Se mantiene la funcionalidad de los casos de uso
+
+![cue2](https://github.com/facilitator-routine/Doc/blob/main/Images/casosuso-e2.png)
 
 ## Backend
 Los componentes principales del backend son los modelos:
