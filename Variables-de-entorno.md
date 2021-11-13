@@ -14,7 +14,7 @@ SPOTIFY_CLIENT_ID= "Tu cliente de spotify"
 
 SPOTIFY_CLIENT_SECRET="el secret de tu client de spotify"
 
-SPOTIFY_REDIRECT_URI ="redirect par middleware"
+SPOTIFY_REDIRECT_URI ="redirect para el middleware"
 
 SESSION_SECRET="random string"
 
